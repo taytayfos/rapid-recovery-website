@@ -243,6 +243,12 @@
 
 <section class="reviews-section" id="reviews" aria-labelledby="pt-reviews-title">
     <div class="section-header reveal"><p class="section-tag">Google Reviews</p><h2 class="section-title" id="pt-reviews-title">Real Patients. Real Experiences.</h2><p>Explore the experiences people have chosen to share publicly about Rapid Recovery on Google.</p></div>
+    <div class="pt-google-rating reveal">
+        <p class="pt-google-label">Google Reviews</p>
+        <p class="pt-google-business">Rapid Recovery: Sports Therapy &amp; Performance</p>
+        <div class="pt-google-score" aria-label="5.0 out of 5 stars"><strong>5.0</strong><span aria-hidden="true">★★★★★</span></div>
+        <p class="pt-google-count">113 Google reviews</p>
+    </div>
     <div class="reviews-cta reveal" style="text-align:center;margin-top:2rem;"><a href="https://maps.app.goo.gl/BEuPQp7cdsnNf3m86?g_st=ic" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View All Google Reviews</a></div>
 </section>
 
@@ -346,4 +352,12 @@
         max-width: 700px;
         margin: 0 auto;
     }
+
+    .pt-google-rating { max-width: 540px; margin: 2rem auto 0; padding: clamp(1.5rem, 5vw, 2.75rem); text-align: center; background: #171717; border: 1px solid #444; }
+    .pt-google-label { font-size: 1.15rem; font-weight: 600; color: #eee; margin: 0 0 .6rem; }
+    .pt-google-business { color: #ccc; font-size: .95rem; margin: 0 0 1rem; }
+    .pt-google-score { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: .7rem; }
+    .pt-google-score strong { font-size: clamp(2.7rem, 7vw, 4rem); line-height: 1; color: #fff; }
+    .pt-google-score span { font-size: clamp(1.65rem, 5vw, 2.35rem); letter-spacing: .09em; color: #fbbc04; }
+    .pt-google-count { color: #ccc; margin: .9rem 0 0; }
 </style>
