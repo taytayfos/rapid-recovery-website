@@ -7,18 +7,25 @@
     import { page } from '$app/stores';
 
     // Determine footer variant based on current page
+    $: isCampaign = $page.route.id === '/free';
     $: footerVariant = $page.url.pathname.startsWith('/pt') ? 'pt' : 'gym';
 </script>
 
 <!-- Skip to main content link -->
 <a href="#main" class="skip-link">Skip to main content</a>
 
-<Nav />
+{#if !isCampaign}
+    <Nav />
+{/if}
 
 <main id="main">
     <slot />
 </main>
 
-<Footer variant={footerVariant} />
+{#if !isCampaign}
+    <Footer variant={footerVariant} />
+{/if}
 <CookieNotice />
-<BackToTop />
+{#if !isCampaign}
+    <BackToTop />
+{/if}
