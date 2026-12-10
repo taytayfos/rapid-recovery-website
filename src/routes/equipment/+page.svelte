@@ -9,7 +9,7 @@
     },
     {
         "image": "etc-dsc00148.webp",
-        "title": "Premier Strength linear row",
+        "title": "Premier Strength row machine",
         "category": "Back"
     },
     {
@@ -34,8 +34,8 @@
     },
     {
         "image": "etc-img_4803.webp",
-        "title": "Seated pressing machine",
-        "category": "Shoulders"
+        "title": "Plate-loaded pressing machine",
+        "category": "Specialty"
     },
     {
         "image": "etc-img_4148.webp",
@@ -64,8 +64,8 @@
     },
     {
         "image": "etc-img_4141.webp",
-        "title": "Premier Strength seated press",
-        "category": "Chest"
+        "title": "Premier Strength plate-loaded machine",
+        "category": "Specialty"
     },
     {
         "image": "etc-img_4140.webp",
@@ -81,11 +81,6 @@
         "image": "etc-dsc07858.webp",
         "title": "Plate-loaded row in use",
         "category": "Back"
-    },
-    {
-        "image": "etc-dsc01691.webp",
-        "title": "Preacher curl in use",
-        "category": "Arms"
     }
 ];
     let active = 'All Equipment';
