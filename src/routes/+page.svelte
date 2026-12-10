@@ -407,8 +407,10 @@
         <p class="location-text">There's limited parking in front of our space so you may need to park in the side lot and walk over depending on how busy we are.</p>
         <div class="location-hours">
             <h4>Hours of Operation:</h4>
-            <p><strong>Monday – Friday:</strong> 4:00am – 10:00pm</p>
-            <p><strong>Saturday – Sunday:</strong> 6:00am – 10:00pm</p>
+            <p><strong>Monday – Friday:</strong> 4:00 AM – 10:00 PM</p>
+            <p><strong>Saturday – Sunday:</strong></p>
+            <p>4:00 AM – 8:00 AM — Members Only</p>
+            <p>8:00 AM – 10:00 PM — Open to All</p>
             <p class="hours-note">Open 365 Days a Year</p>
         </div>
         <div class="location-cta">
