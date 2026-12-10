@@ -85,7 +85,8 @@
         </p>
         <div class="hero-buttons">
             <a href="{base}/#memberships" class="btn btn-primary">Get Started</a>
-            <a href="{base}/free?utm_source=homepage&amp;utm_medium=referral&amp;utm_campaign=free_day_pass" class="btn btn-secondary">Claim Your Free Day Pass</a>
+            <a href={promoHref.replace("&utm_content=homepage_popup", "")} class="btn btn-secondary">Claim Your Free Day Pass</a>
+            <a href="#contact" class="btn btn-secondary">Book Free Tour</a>
         </div>
     </div>
     <div class="hero-scroll" aria-hidden="true">
@@ -633,6 +634,7 @@
     }
 
     .etc-home-hero { background-position:center 66%; }
+    .etc-home-hero .hero-overlay { background:linear-gradient(to bottom,rgba(0,0,0,.28),rgba(0,0,0,.40),rgba(0,0,0,.52)); }
     .etc-definition,.etc-community { padding:clamp(3rem,7vw,7rem) clamp(1.25rem,5vw,5rem); }
     .etc-definition { background:var(--color-bg-alt); border-block:1px solid var(--color-border); }
     .etc-definition-inner { max-width:850px; margin:auto; }
