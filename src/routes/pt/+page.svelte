@@ -241,25 +241,9 @@
     </div>
 </section>
 
-<section class="reviews-section" id="reviews">
-    <div class="section-header reveal">
-        <p class="section-tag">Testimonials</p>
-        <h2 class="section-title">Don't Take Our Word For It, Check Out These Reviews From Our Previous Patients & Clients!</h2>
-    </div>
-    <div class="reviews-widget reveal">
-        <iframe
-            id="msgsndr_reviews"
-            src="https://backend.leadconnectorhq.com/appengine/reviews/get_widget/QWCXhqVIJwvud0EmvvoF"
-            frameborder="0"
-            scrolling="no"
-            style="min-width:100%;width:100%;"
-            height="1157"
-            title="Patient Reviews"
-        ></iframe>
-    </div>
-    <div class="reviews-cta reveal" style="text-align:center;margin-top:2rem;">
-        <a href="https://maps.app.goo.gl/BEuPQp7cdsnNf3m86?g_st=ic" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View Google Reviews</a>
-    </div>
+<section class="reviews-section" id="reviews" aria-labelledby="pt-reviews-title">
+    <div class="section-header reveal"><p class="section-tag">Google Reviews</p><h2 class="section-title" id="pt-reviews-title">Real Patients. Real Experiences.</h2><p>Explore the experiences people have chosen to share publicly about Rapid Recovery on Google.</p></div>
+    <div class="reviews-cta reveal" style="text-align:center;margin-top:2rem;"><a href="https://maps.app.goo.gl/BEuPQp7cdsnNf3m86?g_st=ic" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View All Google Reviews</a></div>
 </section>
 
 <section id="contact">
