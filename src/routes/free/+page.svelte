@@ -11,8 +11,8 @@
 </script>
 
 <svelte:head>
-    <title>Claim Your Free Workout | Elite Training Center</title>
-    <meta name="description" content="Experience Elite Training Center in Allentown, PA. Claim your first workout free and discover serious equipment, a supportive community and an uncrowded training environment." />
+    <title>Claim Your Free Day Pass | Elite Training Center</title>
+    <meta name="description" content="Experience Elite Training Center in Allentown, PA. Claim your free day pass and discover serious equipment, a supportive community and an uncrowded training environment." />
 </svelte:head>
 
 <div class="campaign">
@@ -20,7 +20,7 @@
         <a href="{base}/" aria-label="Elite Training Center home">
             <img src="{base}/images/logo2.png" alt="Elite Training Center" />
         </a>
-        <a href={formUrl} class="campaign-button header-button">Claim Free Workout</a>
+        <a href={formUrl} class="campaign-button header-button">Claim Your Free Day Pass</a>
     </header>
 
     <section class="campaign-hero" style="background-image: linear-gradient(90deg, rgba(5,5,5,.94), rgba(5,5,5,.62)), url('{base}/images/home_page.jpg');" aria-labelledby="free-title">
@@ -30,15 +30,15 @@
                 <h1 id="free-title">Your first workout <span>is on us.</span></h1>
                 <p class="lead">Built for people who take training seriously.</p>
                 <p class="description">Hand-picked equipment. An uncrowded training environment. A community that wants to see you succeed. Come experience the difference for yourself.</p>
-                <a href={formUrl} class="campaign-button">Claim Your Free Workout</a>
-                <p class="small-note">No membership commitment required.</p>
+                <a href={formUrl} class="campaign-button">Claim Your Free Day Pass</a>
+                <p class="small-note">Complimentary gym access for your first visit. No membership commitment required.</p>
                 <a href="#why" class="quiet-link">See what makes Elite different ↓</a>
             </div>
 
             <div class="campaign-form" id="claim">
-                <p class="form-kicker">Your first workout is free</p>
+                <p class="form-kicker">Your free day pass</p>
                 <h2>Claim yours.</h2>
-                <iframe src={formUrl} title="Claim your free workout at Elite Training Center" loading="eager"></iframe>
+                <iframe src={formUrl} title="Claim your free day pass at Elite Training Center" loading="eager"></iframe>
                 <p class="form-fallback">Having trouble with the form? <a href={formUrl} target="_blank" rel="noopener noreferrer">Open it directly.</a></p>
                 <p class="form-fallback"><a href="{base}/privacy-policy">Privacy policy</a></p>
             </div>
@@ -77,7 +77,7 @@
         <p class="location-note">Dorneyville Shopping Center · Entrance at the rear</p>
         <p class="location-note">18+ training facility. Contact us about exceptions.</p>
         <div class="location-actions">
-            <a href={formUrl} class="campaign-button">Claim Your Free Workout</a>
+            <a href={formUrl} class="campaign-button">Claim Your Free Day Pass</a>
             <a class="outline-button" href="https://www.google.com/maps/dir/?api=1&destination=3243+Hamilton+Blvd,+Allentown,+PA+18103" target="_blank" rel="noopener noreferrer">Get Directions</a>
         </div>
     </section>
