@@ -20,7 +20,7 @@
         <a href="{base}/" aria-label="Elite Training Center home">
             <img src="{base}/images/logo2.png" alt="Elite Training Center" />
         </a>
-        <a href="#claim" class="campaign-button header-button">Claim Free Workout</a>
+        <a href={formUrl} class="campaign-button header-button">Claim Free Workout</a>
     </header>
 
     <section class="campaign-hero" style="background-image: linear-gradient(90deg, rgba(5,5,5,.94), rgba(5,5,5,.62)), url('{base}/images/home_page.jpg');" aria-labelledby="free-title">
@@ -30,7 +30,7 @@
                 <h1 id="free-title">Your first workout <span>is on us.</span></h1>
                 <p class="lead">Built for people who take training seriously.</p>
                 <p class="description">Hand-picked equipment. An uncrowded training environment. A community that wants to see you succeed. Come experience the difference for yourself.</p>
-                <a href="#claim" class="campaign-button">Claim Your Free Workout</a>
+                <a href={formUrl} class="campaign-button">Claim Your Free Workout</a>
                 <p class="small-note">No membership commitment required.</p>
                 <a href="#why" class="quiet-link">See what makes Elite different ↓</a>
             </div>
@@ -77,7 +77,7 @@
         <p class="location-note">Dorneyville Shopping Center · Entrance at the rear</p>
         <p class="location-note">18+ training facility. Contact us about exceptions.</p>
         <div class="location-actions">
-            <a href="#claim" class="campaign-button">Claim Your Free Workout</a>
+            <a href={formUrl} class="campaign-button">Claim Your Free Workout</a>
             <a class="outline-button" href="https://www.google.com/maps/dir/?api=1&destination=3243+Hamilton+Blvd,+Allentown,+PA+18103" target="_blank" rel="noopener noreferrer">Get Directions</a>
         </div>
     </section>
