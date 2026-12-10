@@ -71,7 +71,7 @@
 </svelte:head>
 
 <!-- Hero Section -->
-<section class="hero" id="home" aria-labelledby="hero-title" style="background-image: url('{base}/images/home_page.jpg');">
+<section class="hero etc-home-hero" id="home" aria-labelledby="hero-title" style="background-image: url('{base}/images/etc-img_7035.webp');">
     <div class="hero-overlay" aria-hidden="true"></div>
     
     <div class="hero-content">
@@ -85,7 +85,7 @@
         </p>
         <div class="hero-buttons">
             <a href="{base}/#memberships" class="btn btn-primary">Get Started</a>
-            <a href="#contact" class="btn btn-secondary">Book Free Tour</a>
+            <a href="{base}/free?utm_source=homepage&amp;utm_medium=referral&amp;utm_campaign=free_day_pass" class="btn btn-secondary">Claim Your Free Day Pass</a>
         </div>
     </div>
     <div class="hero-scroll" aria-hidden="true">
@@ -98,8 +98,8 @@
 <section class="about" id="about" aria-labelledby="about-title">
     <div class="about-grid">
         <div class="about-image reveal">
-            <img src="{base}/images/about_legs.jpg" 
-                 alt="Interior view of Rapid Recovery gym showing professional weight training equipment" 
+            <img src="{base}/images/etc-dsc00373.webp" 
+                 alt="An Elite athlete training with a partner nearby" 
                  loading="lazy"
                  width="800"
                  height="1000">
@@ -191,8 +191,8 @@
         <h2 class="section-title">Elite Level Everything</h2>
     </div>
     <div class="features-grid">
-        <a href="{base}/facilities#equipment" class="feature-card reveal">
-            <img src="{base}/images/faculty.jpg" alt="Hand-picked equipment">
+        <a href="{base}/equipment" class="feature-card reveal">
+            <img src="{base}/images/etc-dsc00164.webp" alt="Hand-picked equipment">
             <div class="feature-overlay">
                 <h3>Hand Picked Equipment</h3>
                 <p>Custom pieces from around the world</p>
@@ -219,6 +219,34 @@
                 <p>Hand-selected, vetted coaches</p>
             </div>
         </a>
+    </div>
+</section>
+
+<!-- Elite philosophy -->
+<section class="etc-definition" id="standard" aria-labelledby="standard-title">
+    <div class="etc-definition-inner">
+        <p class="section-tag">Setting the Standard Since 2026</p>
+        <h2 id="standard-title" class="section-title">What It Means to Be Elite</h2>
+        <p class="etc-word">ELITE</p>
+        <p class="etc-pronunciation">/əˈlēt/ adjective</p>
+        <p class="etc-definition-lead">A standard earned—not inherited, given, or claimed.</p>
+        <p>Built in the early mornings, the late nights, the failed reps, and the decision to return anyway. It is discipline without applause, effort without excuses, and the consistent choice to demand your absolute best—regardless of circumstance or outcome.</p>
+        <p>At Elite Training Center, it means respecting the work, the room, and the people beside you—while refusing to lower the standard for anyone, including yourself.</p>
+        <p class="etc-definition-quote">Elite is not something you call yourself.<br />It is the standard you hold yourself to.</p>
+    </div>
+</section>
+
+<!-- Community -->
+<section class="etc-community" id="community" aria-labelledby="community-title">
+    <div class="etc-community-grid">
+        <img src="{base}/images/etc-dsc07841.webp" alt="Three athletes training together at Elite Training Center" loading="lazy" decoding="async" />
+        <div>
+            <p class="section-tag">More Than a Gym</p>
+            <h2 class="section-title" id="community-title">Serious Training. Strong Community.</h2>
+            <p>We take training seriously, but we don't take ourselves too seriously. Elite is built around people who push each other, support each other, and share a passion for becoming better.</p>
+            <p>From everyday training to competitions and community events, the people beside you are part of what makes Elite different.</p>
+            <a href="{base}/community" class="btn btn-primary">Explore Our Community</a>
+        </div>
     </div>
 </section>
 
@@ -603,4 +631,19 @@
         max-width: 700px;
         margin: 0 auto;
     }
+
+    .etc-home-hero { background-position:center 66%; }
+    .etc-definition,.etc-community { padding:clamp(3rem,7vw,7rem) clamp(1.25rem,5vw,5rem); }
+    .etc-definition { background:var(--color-bg-alt); border-block:1px solid var(--color-border); }
+    .etc-definition-inner { max-width:850px; margin:auto; }
+    .etc-word { font:700 clamp(5rem,15vw,10rem)/1 var(--font-display); color:var(--color-silver); letter-spacing:.08em; margin:1.5rem 0 .5rem; }
+    .etc-pronunciation { color:var(--color-text-muted); padding-bottom:1rem; border-bottom:1px solid var(--color-border); }
+    .etc-definition-inner p:not(.etc-word):not(.section-tag) { font-size:clamp(1rem,2vw,1.2rem); line-height:1.7; margin-bottom:1.3rem; }
+    .etc-definition-inner .etc-definition-lead { font-weight:600; color:var(--color-white); }
+    .etc-definition-inner .etc-definition-quote { border-block:1px solid var(--color-silver-dark); padding:1.5rem 0; font-family:var(--font-display); font-size:clamp(1.5rem,3vw,2.3rem)!important; font-weight:600; color:var(--color-white); }
+    .etc-community-grid { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:clamp(1.5rem,5vw,4rem); align-items:center; max-width:1280px; margin:auto; }
+    .etc-community-grid img { width:100%; aspect-ratio:4/3; object-fit:cover; }
+    .etc-community-grid p:not(.section-tag) { color:var(--color-text-muted); line-height:1.7; margin:1rem 0; }
+    .etc-community-grid .btn { margin-top:1rem; }
+    @media(max-width:760px){.etc-community-grid{grid-template-columns:1fr;}.etc-home-hero{background-position:65% center;}}
 </style>
