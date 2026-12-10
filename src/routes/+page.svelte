@@ -1,4 +1,5 @@
 <script>
+    import GymReviewGallery from '$lib/components/GymReviewGallery.svelte';
     import { base } from '$app/paths';
     import { onMount } from 'svelte';
     import ContactForm from '$lib/components/ContactForm.svelte';
@@ -375,24 +376,10 @@
 
 <!-- Reviews Section -->
 <section class="reviews-section" id="reviews" aria-labelledby="reviews-title">
-    <div class="section-header reveal">
-        <p class="section-tag">Testimonials</p>
-        <h2 class="section-title" id="reviews-title">Reviews & Testimonials</h2>
-    </div>
-    <div class="reviews-content reveal">
-        <p class="reviews-intro">See what our members are saying about Rapid Recovery: Elite Training Center</p>
-        <div class="reviews-map-wrapper">
-            <iframe
-                title="Rapid Recovery: Elite Training Center on Google Maps"
-                src="https://www.google.com/maps?cid=1365545417083028674&output=embed"
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-            ></iframe>
-        </div>
-        <div class="reviews-cta">
-            <a href="https://www.google.com/maps?cid=1365545417083028674" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Read Our Google Reviews</a>
-        </div>
-    </div>
+    <div class="section-header reveal"><p class="section-tag">The Community Speaks</p><h2 class="section-title" id="reviews-title">Don't Just Take Our Word for It.</h2></div>
+    <div class="reviews-content reveal"><p class="reviews-intro">Hear from the people who make Elite more than a gym.</p>
+    <GymReviewGallery />
+    <div class="reviews-cta"><a href="https://www.google.com/maps?cid=1365545417083028674" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View All Google Reviews</a></div></div>
 </section>
 
 <!-- Location Section -->
