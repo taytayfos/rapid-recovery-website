@@ -30,11 +30,11 @@
             <div class="legal-section highlight-section">
                 <h2>Important: How to Cancel Your Membership</h2>
                 <div class="cancellation-options">
-                    <div class="cancellation-option">
+                    <div class="cancellation-option single-option">
                         <div class="option-content">
                             <h3>Visit the Gym in Person</h3>
                             <p>For standard membership cancellations, please visit Elite Training Center in person and speak with a team member to complete your cancellation request.</p>
-                            <div class="staffed-hours">
+                            <div class="location-hours">
                                 <strong>Hours of Operation:</strong>
                                 <p><strong>Monday – Friday:</strong> 4:00 AM – 10:00 PM</p>
                                 <p><strong>Saturday – Sunday:</strong></p>
@@ -78,3 +78,8 @@
         </div>
     </section>
 </div>
+
+<style>
+    .single-option { grid-template-columns: minmax(0, 1fr); }
+    .single-option:hover { transform: none; }
+</style>
