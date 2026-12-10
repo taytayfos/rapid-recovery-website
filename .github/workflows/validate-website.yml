@@ -1,0 +1,35 @@
+name: Validate website
+on:
+  push:
+    branches: [etc-photo-refresh]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Verify all new image references
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          assets = set()
+          for path in pathlib.Path('src').rglob('*.svelte'):
+              assets.update(re.findall(r'etc-[a-z0-9_-]+\.webp', path.read_text()))
+          missing = sorted(a for a in assets if not (pathlib.Path('static/images') / a).is_file())
+          assert not missing, f'Missing assets: {missing}'
+          print(f'Validated {len(assets)} image references.')
+          PY
+      - run: npm run build
+      - name: Verify generated pages
+        run: |
+          for route in equipment community facilities shop free; do
+            test -f "build/$route.html" || test -f "build/$route/index.html" || exit 1
+          done

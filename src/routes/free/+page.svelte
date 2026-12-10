@@ -25,9 +25,9 @@
     });
 
     const features = [
-        { image: 'faculty.jpg', alt: 'Strength equipment at Elite Training Center', title: 'Hand-picked equipment', copy: 'High-end and hard-to-find equipment selected for people who care about how they train.' },
-        { image: 'turf.jpg', alt: 'Dedicated training turf', title: 'Uncrowded by design', copy: 'A 500-member cap helps protect the quality of your training environment.' },
-        { image: 'about_legs.jpg', alt: 'The Elite Training Center gym floor', title: 'Serious training. Strong community.', copy: 'Train alongside people who push themselves, support each other, and respect the space. Effort belongs here.' },
+        { image: 'etc-dsc00164.webp', alt: 'Strength equipment at Elite Training Center', title: 'Hand-picked equipment', copy: 'High-end and hard-to-find equipment selected for people who care about how they train.' },
+        { image: 'etc-img_7035.webp', alt: 'Wide view of the Elite gym floor', title: 'Uncrowded by design', copy: 'A 500-member cap helps protect the quality of your training environment.' },
+        { image: 'etc-dsc07841.webp', alt: 'Athletes training together at Elite Training Center', title: 'Serious training. Strong community.', copy: 'Train alongside people who push themselves, support each other, and respect the space. Effort belongs here.' },
         { image: 'recovery_services.jpg', alt: 'Recovery amenities at Elite Training Center', title: 'Recovery built in', copy: 'Infrared saunas, Normatec compression, a posing room, and dedicated space for mobility.' }
     ];
 </script>
@@ -45,7 +45,7 @@
         <a href={formUrl} class="campaign-button header-button">Claim Your Free Day Pass</a>
     </header>
 
-    <section class="campaign-hero" style="background-image: linear-gradient(90deg, rgba(5,5,5,.94), rgba(5,5,5,.62)), url('{base}/images/home_page.jpg');" aria-labelledby="free-title">
+    <section class="campaign-hero" style="background-image: linear-gradient(90deg, rgba(5,5,5,.94), rgba(5,5,5,.62)), url('{base}/images/etc-img_7031.webp');" aria-labelledby="free-title">
         <div class="campaign-grid">
             <div class="campaign-intro">
                 <p class="kicker">Elite Training Center · Allentown, PA</p>

@@ -102,7 +102,7 @@
             <li class="nav-dropdown" class:open={activeDropdown === 'gym'}>
                 <button 
                     class="nav-dropdown-trigger"
-                    class:active={isActive('/facilities')}
+                    class:active={isActive('/facilities') || isActive('/equipment')}
                     on:click|stopPropagation={() => toggleDropdown('gym')}
                     aria-expanded={activeDropdown === 'gym'}
                     aria-haspopup="true"
@@ -114,7 +114,7 @@
                 </button>
                 <ul class="dropdown-menu" role="menu">
                     <li role="none"><a href="{base}/facilities" role="menuitem" on:click={() => activeDropdown = null}>Facilities</a></li>
-                    <li role="none"><a href="{base}/facilities#equipment" role="menuitem" on:click={() => activeDropdown = null}>Equipment</a></li>
+                    <li role="none"><a href="{base}/equipment" role="menuitem" on:click={() => activeDropdown = null}>Equipment</a></li>
                     <li role="none"><a href="{base}/facilities#turf" role="menuitem" on:click={() => activeDropdown = null}>Turf Area</a></li>
                     <li role="none"><a href="{base}/facilities#recovery" role="menuitem" on:click={() => activeDropdown = null}>Recovery</a></li>
                     <li role="none"><a href="{base}/facilities#posing-room" role="menuitem" on:click={() => activeDropdown = null}>Posing Room</a></li>
@@ -145,7 +145,7 @@
             <li class="nav-dropdown" class:open={activeDropdown === 'community'}>
                 <button 
                     class="nav-dropdown-trigger"
-                    class:active={isActive('/media') || isActive('/business-network') || isActive('/shop')}
+                    class:active={isActive('/community') || isActive('/media') || isActive('/business-network') || isActive('/shop')}
                     on:click|stopPropagation={() => toggleDropdown('community')}
                     aria-expanded={activeDropdown === 'community'}
                     aria-haspopup="true"
@@ -156,6 +156,7 @@
                     </svg>
                 </button>
                 <ul class="dropdown-menu" role="menu">
+                    <li role="none"><a href="{base}/community" role="menuitem" on:click={() => activeDropdown = null}>Community &amp; Events</a></li>
                     <li role="none"><a href="{base}/media" role="menuitem" on:click={() => activeDropdown = null}>Media & Podcast</a></li>
                     <li role="none"><a href="{base}/business-network" role="menuitem" on:click={() => activeDropdown = null}>Business Network</a></li>
                     <li role="none"><a href="{base}/shop" role="menuitem" on:click={() => activeDropdown = null}>Shop</a></li>
@@ -209,7 +210,7 @@
         <div class="mobile-section">
             <span class="mobile-section-title">The Gym</span>
             <a href="{base}/facilities" class="mobile-link" on:click={closeMobileMenu}>Facilities</a>
-            <a href="{base}/facilities#equipment" class="mobile-link" on:click={closeMobileMenu}>Equipment</a>
+            <a href="{base}/equipment" class="mobile-link" on:click={closeMobileMenu}>Equipment</a>
             <a href="{base}/facilities#turf" class="mobile-link" on:click={closeMobileMenu}>Turf Area</a>
             <a href="{base}/facilities#recovery" class="mobile-link" on:click={closeMobileMenu}>Recovery</a>
             <a href="{base}/facilities#posing-room" class="mobile-link" on:click={closeMobileMenu}>Posing Room</a>
@@ -225,6 +226,7 @@
         <!-- Community -->
         <div class="mobile-section">
             <span class="mobile-section-title">Community</span>
+            <a href="{base}/community" class="mobile-link" on:click={closeMobileMenu}>Community &amp; Events</a>
             <a href="{base}/media" class="mobile-link" on:click={closeMobileMenu}>Media & Podcast</a>
             <a href="{base}/business-network" class="mobile-link" on:click={closeMobileMenu}>Business Network</a>
             <a href="{base}/shop" class="mobile-link" on:click={closeMobileMenu}>Shop</a>

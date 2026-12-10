@@ -30,7 +30,7 @@
 </svelte:head>
 
 <!-- Hero Section -->
-<section class="hero pt-hero" id="home" aria-labelledby="hero-title" style="background-image: url('{base}/images/faculty.jpg');">
+<section class="hero pt-hero" id="home" aria-labelledby="hero-title" style="background-image: url('{base}/images/etc-dsc01772.webp');">
     <div class="hero-overlay" aria-hidden="true"></div>
     
     <div class="hero-content">
@@ -70,6 +70,16 @@
             And we're not done. As the community grows, so will the equipment lineup. Your feedback matters here — if there's something you want to see, we're listening.
         </p>
     </div>
+</section>
+
+<section class="etc-inside" aria-labelledby="inside-title">
+    <div class="section-header"><p class="section-tag">Inside Elite</p><h2 class="section-title" id="inside-title">Hand-Picked. Never Ordinary.</h2></div>
+    <div class="etc-photo-grid">
+    <a href="{base}/images/etc-dsc00164.webp" target="_blank" rel="noopener noreferrer"><img src="{base}/images/etc-dsc00164.webp" alt="Premier Strength equipment and murals" loading="lazy" decoding="async" /></a>
+    <a href="{base}/images/etc-dsc00148.webp" target="_blank" rel="noopener noreferrer"><img src="{base}/images/etc-dsc00148.webp" alt="Plate-loaded row machine" loading="lazy" decoding="async" /></a>
+    <a href="{base}/images/etc-img_6251.webp" target="_blank" rel="noopener noreferrer"><img src="{base}/images/etc-img_6251.webp" alt="Watson plate-loaded machine" loading="lazy" decoding="async" /></a>
+</div>
+    <div class="etc-center"><a href="{base}/equipment" class="btn btn-primary">Explore the Equipment Collection</a></div>
 </section>
 
 <!-- Turf Area Section -->
@@ -210,4 +220,10 @@
         justify-content: center;
         flex-wrap: wrap;
     }
-</style>
+
+    .etc-photo-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr)); gap:1rem; max-width:1200px; margin:2rem auto; }
+    .etc-photo-grid a { display:block; overflow:hidden; background:var(--color-bg-alt); border:1px solid var(--color-border); }
+    .etc-photo-grid img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; transition:transform .2s; }
+    .etc-photo-grid a:hover img { transform:scale(1.025); }
+    .etc-photo-grid a:focus-visible { outline:2px solid var(--color-white); outline-offset:4px; }
+ .etc-inside{padding:3rem clamp(1rem,5vw,4rem);background:var(--color-bg-alt);} .etc-center{text-align:center;margin:1.5rem 0;} </style>
