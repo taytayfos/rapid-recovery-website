@@ -5,6 +5,7 @@
     import Dialog from '$lib/components/Dialog.svelte';
 
     let promoDialog;
+    let promoHref = base + '/free?utm_source=homepage&utm_medium=referral&utm_campaign=free_day_pass&utm_content=homepage_popup';
 
     onMount(() => {
         // Re-initialize form embed script for SPA navigation
@@ -14,12 +15,32 @@
         formScript.src = 'https://link.elitetrainingcenter.org/js/form_embed.js';
         document.body.appendChild(formScript);
 
-        // Show promo popup after 15 seconds
+        // Preserve campaign attribution when the homepage popup sends visitors to /free.
+        const incoming = new URLSearchParams(window.location.search);
+        const campaign = new URLSearchParams();
+        const source = incoming.get('utm_source');
+        const knownSources = ['chatgpt', 'instagram', 'facebook', 'billboard', 'google', 'homepage'];
+        campaign.set('utm_source', knownSources.includes(source) ? source : (incoming.has('oppref') ? 'chatgpt' : 'homepage'));
+        const medium = incoming.get('utm_medium');
+        campaign.set('utm_medium', ['paid', 'cpc', 'organic', 'referral', 'offline'].includes(medium) ? medium : (campaign.get('utm_source') === 'chatgpt' ? 'paid' : 'referral'));
+        campaign.set('utm_campaign', 'free_day_pass');
+        campaign.set('utm_content', 'homepage_popup');
+        const clickRef = incoming.get('oppref');
+        if (clickRef) campaign.set('oppref', clickRef);
+        promoHref = base + '/free?' + campaign.toString();
+
+        // Show the offer after 10 seconds, at most once per browser session.
         const promoTimeout = setTimeout(() => {
-            if (promoDialog) {
-                promoDialog.showModal();
+            if (!promoDialog || promoDialog.open) return;
+            try {
+                if (sessionStorage.getItem('etc-day-pass-popup-seen')) return;
+                sessionStorage.setItem('etc-day-pass-popup-seen', '1');
+            } catch {
+                // If session storage is blocked, avoid interrupting the visitor.
+                return;
             }
-        }, 15000);
+            promoDialog.showModal();
+        }, 10000);
 
         // Scroll reveal animation
         const checkReveal = () => {
@@ -390,10 +411,11 @@
 <!-- Promo Popup Dialog -->
 <Dialog bind:dialog={promoDialog}>
     <div class="promo-popup-content">
-        <h3>Waived Initiation/Application Fee</h3>
-        <p class="promo-highlight">Want to save $100?</p>
-        <p>Schedule a tour with us and when you sign up for a contracted or non-contracted membership we will waive your $100 Initiation/Application Fee!</p>
-        <a href="#contact" class="btn btn-primary" on:click={() => promoDialog.close()}>Schedule a Tour</a>
+        <h3>Your First Day Is On Us</h3>
+        <p class="promo-highlight">Experience the Elite Difference.</p>
+        <p>Built for people who take training seriously. Experience our hand-picked equipment, uncrowded training environment, and supportive community with a complimentary day pass.</p>
+        <a href={promoHref} class="btn btn-primary" on:click={() => promoDialog.close()}>Claim Your Free Day Pass</a>
+        <p>No membership commitment required.</p>
         <button class="btn btn-text" on:click={() => promoDialog.close()}>Maybe Later</button>
     </div>
 </Dialog>

@@ -7,7 +7,7 @@
     import { page } from '$app/stores';
 
     // Determine footer variant based on current page
-    $: isCampaign = $page.route.id === '/free';
+    $: isCampaign = $page.route.id === '/free' || $page.route.id === '/free/thanks';
     $: footerVariant = $page.url.pathname.startsWith('/pt') ? 'pt' : 'gym';
 </script>
 

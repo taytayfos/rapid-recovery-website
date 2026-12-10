@@ -1,7 +1,29 @@
 <script>
     import { base } from '$app/paths';
+    import { onMount } from 'svelte';
 
-    const formUrl = 'https://forms.zohopublic.com/elitetrainingcenter1/form/ETCFreeWorkout/formperma/9goCXAjDV4jjWJedH2hozhvOsSruCjPI7GkcBHTdJVE';
+    const formPermalink = 'https://forms.zohopublic.com/elitetrainingcenter1/form/ETCFreeWorkout/formperma/9goCXAjDV4jjWJedH2hozhvOsSruCjPI7GkcBHTdJVE';
+    const sourceNames = ['chatgpt', 'instagram', 'facebook', 'billboard', 'google', 'homepage'];
+    let formUrl = formPermalink + '?referrername=free_untagged';
+    let formReady = false;
+
+    onMount(() => {
+        const incoming = new URLSearchParams(window.location.search);
+        const taggedSource = incoming.get('utm_source');
+        const source = sourceNames.includes(taggedSource) ? taggedSource : (incoming.has('oppref') ? 'chatgpt' : 'free_untagged');
+        const medium = incoming.get('utm_medium');
+        const fromPopup = incoming.get('utm_content') === 'homepage_popup';
+        const query = new URLSearchParams();
+        // Zoho records referrername in All Entries. Never send contact information in URLs.
+        query.set('referrername', source + (fromPopup ? '_homepage_popup' : ''));
+        if (source !== 'free_untagged') query.set('utm_source', source);
+        if (['paid', 'cpc', 'organic', 'referral', 'offline'].includes(medium)) query.set('utm_medium', medium);
+        if (incoming.get('utm_campaign') === 'free_day_pass') query.set('utm_campaign', 'free_day_pass');
+        if (fromPopup) query.set('utm_content', 'homepage_popup');
+        formUrl = formPermalink + '?' + query.toString();
+        formReady = true;
+    });
+
     const features = [
         { image: 'faculty.jpg', alt: 'Strength equipment at Elite Training Center', title: 'Hand-picked equipment', copy: 'High-end and hard-to-find equipment selected for people who care about how they train.' },
         { image: 'turf.jpg', alt: 'Dedicated training turf', title: 'Uncrowded by design', copy: 'A 500-member cap helps protect the quality of your training environment.' },
@@ -38,7 +60,9 @@
             <div class="campaign-form" id="claim">
                 <p class="form-kicker">Your free day pass</p>
                 <h2>Claim yours.</h2>
-                <iframe src={formUrl} title="Claim your free day pass at Elite Training Center" loading="eager"></iframe>
+                {#if formReady}
+                    <iframe src={formUrl} title="Claim your free day pass at Elite Training Center" loading="eager"></iframe>
+                {/if}
                 <p class="form-fallback">Having trouble with the form? <a href={formUrl} target="_blank" rel="noopener noreferrer">Open it directly.</a></p>
                 <p class="form-fallback"><a href="{base}/privacy-policy">Privacy policy</a></p>
             </div>
