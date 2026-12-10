@@ -29,33 +29,23 @@
 
             <div class="legal-section highlight-section">
                 <h2>Important: How to Cancel Your Membership</h2>
-                <p><strong>Please note: We do not process membership cancellations via email.</strong></p>
-                <p>To cancel your membership, you must either:</p>
                 <div class="cancellation-options">
                     <div class="cancellation-option">
-                        <div class="option-number">1</div>
                         <div class="option-content">
                             <h3>Visit the Gym in Person</h3>
-                            <p>Stop by during our staffed hours to speak with a team member who can process your cancellation request.</p>
+                            <p>For standard membership cancellations, please visit Elite Training Center in person and speak with a team member to complete your cancellation request.</p>
                             <div class="staffed-hours">
-                                <strong>Staffed Hours:</strong><br>
-                                Monday-Friday: 8:00am-9:00pm<br>
-                                Saturday-Sunday: 8:00am-6:00pm
+                                <strong>Hours of Operation:</strong>
+                                <p><strong>Monday – Friday:</strong> 4:00 AM – 10:00 PM</p>
+                                <p><strong>Saturday – Sunday:</strong></p>
+                                <p>4:00 AM – 8:00 AM — Members Only</p>
+                                <p>8:00 AM – 10:00 PM — Open to All</p>
                             </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cancellation-option">
-                        <div class="option-number">2</div>
-                        <div class="option-content">
-                            <h3>Call Us Directly</h3>
-                            <p>Contact us by phone to receive further instructions from our staff.</p>
-                            <div class="contact-phone">
-                                <strong>Phone:</strong> <a href="tel:+1XXXXXXXXXX">(XXX) XXX-XXXX</a>
-                            </div>
+                            <p>Please visit when a team member is available. These are facility access hours.</p>
                         </div>
                     </div>
                 </div>
+                <p>Nothing in this policy limits cancellation methods or rights available under your membership agreement or applicable law, including written notice by certified mail where applicable. If you enrolled online, please use the remote cancellation method available under your membership agreement or contact us using the email below for assistance completing your cancellation without an in-person visit.</p>
             </div>
 
             <div class="legal-section">
@@ -75,7 +65,7 @@
                 </p>
                 <div class="contact-info-legal">
                     <p><strong>Location:</strong> 3243 Hamilton Blvd, Allentown, PA 18103</p>
-                    <p><strong>Phone:</strong> <a href="tel:+1XXXXXXXXXX">(XXX) XXX-XXXX</a></p>
+                    <p><strong>Phone:</strong> <a href="tel:+16105549009">(610) 554-9009</a></p>
                     <p><strong>Email:</strong> <a href="mailto:info@rapidrecoveryelite.com">info@rapidrecoveryelite.com</a></p>
                 </div>
             </div>
