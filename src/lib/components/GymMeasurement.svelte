@@ -33,9 +33,10 @@
             script.src = 'https://bzrcdn.openai.com/sdk/oaiq.min.js';
             document.head.appendChild(script);
         }
-        window.oaiq('consent', false);
-        window.oaiq('init', { pixelId });
+        // initialize() runs only after explicit consent. Do not reset an
+        // already-granted consent on the return from Zoho (attribution cookies).
         window.oaiq('consent', true);
+        window.oaiq('init', { pixelId });
         started = true;
     }
 
@@ -73,7 +74,16 @@
             localStorage.setItem(consentKey,value);
             choice = value;
             if (value === 'accepted') track();
-            else if (started && window.oaiq) { window.oaiq('consent',false); started=false; }
+            else {
+                if (window.oaiq) window.oaiq('consent',false);
+                // Remove prior first-party measurement cookies even when this
+                // document never loaded the SDK (e.g. refreshed thank-you page).
+                for (const name of ['__oppref','__obref']) {
+                    document.cookie = name + '=; Max-Age=0; path=/; SameSite=Lax';
+                }
+                started = false;
+                pageSent = false;
+            }
         } catch { choice = 'declined'; if (window.oaiq) window.oaiq('consent',false); }
     }
 
