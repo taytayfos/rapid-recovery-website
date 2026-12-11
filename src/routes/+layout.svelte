@@ -25,7 +25,9 @@
 {#if !isCampaign}
     <Footer variant={footerVariant} />
 {/if}
-<CookieNotice />
+{#if !isCampaign}
+    <CookieNotice />
+{/if}
 {#if !isCampaign}
     <BackToTop />
 {/if}

@@ -63,7 +63,7 @@
                 {#if formReady}
                     <iframe src={formUrl} title="Claim your free day pass at Elite Training Center" loading="eager"></iframe>
                 {/if}
-                <p class="form-fallback">Having trouble with the form? <a href={formUrl} target="_blank" rel="noopener noreferrer">Open it directly.</a></p>
+                <p class="form-fallback">Having trouble with the form? <a href={formUrl}>Open it directly.</a></p>
                 <p class="form-fallback"><a href="{base}/privacy-policy">Privacy policy</a></p>
             </div>
         </div>
