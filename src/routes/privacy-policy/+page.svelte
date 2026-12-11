@@ -61,7 +61,7 @@
                 </ul>
 
                 <h3>Optional Gym Advertising Measurement</h3>
-                <p>On our free gym day pass landing and confirmation pages only, visitors can choose whether to allow the OpenAI Measurement Pixel to measure ad visits and day pass requests. If allowed, the service may receive event details, browser and attribution identifiers, and technical information such as IP address. We do not intentionally include contact form responses or physical therapy information in these measurement events. Visitors can decline or turn off measurement on the free day pass pages without affecting their ability to request a pass. The pixel uses first-party cookies when measurement is allowed.</p>
+                <p>On our free gym day pass landing and confirmation pages only, visitors can choose whether to allow the OpenAI Measurement Pixel to measure ad visits and day pass requests. If allowed, the service may receive event details, browser and attribution identifiers, and technical information such as IP address. We do not manually send contact form responses or physical therapy information with these events. Where automatic advanced matching is enabled, the pixel may detect supported contact information on the measured pages, hash it in the browser and include those hashes for attribution. Visitors can decline or turn off measurement on the free day pass pages without affecting their ability to request a pass. The pixel uses first-party cookies when measurement is allowed.</p>
                 <p>See <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener noreferrer">OpenAI's privacy policy</a> for information about its data practices.</p>
 
                 <h3>Communications</h3>
