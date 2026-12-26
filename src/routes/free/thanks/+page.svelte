@@ -12,7 +12,9 @@
         <a href="{base}/" aria-label="Elite Training Center homepage"><img src="{base}/images/logo2.png" alt="Elite Training Center" /></a>
         <p class="eyebrow">More than a gym</p>
         <h1>You're <span>in.</span></h1>
-        <p class="intro">Thank you for requesting your free day pass.</p>
+        <p class="intro">Check your email for your VIP Free Day Pass.</p>
+        <p>Your personalized pass is on its way! If you don't see it in your inbox within a few minutes, please check your <strong>spam or junk folder</strong>.</p>
+        <p>Your pass is valid for 7 days from the issue date and time.</p>
         <p>Our team will be in touch to help you get set up for your first visit. We look forward to seeing you at Elite.</p>
         <div class="address">
             <strong>Elite Training Center</strong>
